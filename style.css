@@ -1,0 +1,19 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background: linear-gradient(135deg, #11998e, #38ef7d); min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; }
+.app { width: 100%; max-width: 400px; background: white; border-radius: 25px; padding: 30px; }
+.app h1 { text-align: center; color: #1e293b; font-size: 24px; margin-bottom: 25px; display: flex; justify-content: center; gap: 10px; }
+.input-group { margin-bottom: 20px; }
+.input-group label { display: block; font-weight: 600; color: #64748b; margin-bottom: 8px; }
+.input-group input { width: 100%; padding: 15px; border: 2px solid #e2e8f0; border-radius: 12px; font-size: 18px; }
+.tip-buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 20px; }
+.tip-btn { padding: 12px; border: 2px solid #e2e8f0; border-radius: 10px; background: white; cursor: pointer; font-weight: 600; transition: all 0.3s; }
+.tip-btn.active { background: #11998e; color: white; border-color: #11998e; }
+button { width: 100%; background: #11998e; color: white; border: none; padding: 15px; border-radius: 25px; font-size: 16px; font-weight: 600; cursor: pointer; }
+.result { margin-top: 25px; padding: 20px; background: #f8fafc; border-radius: 15px; }
+.total, .tip-amount, .per-person { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #e2e8f0; }
+.total b, .tip-amount b, .per-person b { color: #11998e; font-size: 18px; }
+.split { margin-top: 20px; text-align: center; }
+.split label { display: block; font-weight: 600; color: #64748b; margin-bottom: 10px; }
+.split-controls { display: flex; justify-content: center; align-items: center; gap: 20px; }
+.split-controls button { width: 50px; height: 50px; border: none; border-radius: 50%; background: #e2e8f0; font-size: 24px; cursor: pointer; }
+.split-controls span { font-size: 24px; font-weight: 700; width: 50px; }
